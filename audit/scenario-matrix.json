@@ -1,0 +1,1244 @@
+{
+  "engine": "deterministic_rule",
+  "scenario_count": 36,
+  "checks": 102,
+  "passed": 102,
+  "results": [
+    {
+      "scenario": "S01",
+      "variant": "fault",
+      "input_id": "4ea076d8f14ecc73",
+      "family": "turns",
+      "split": "development",
+      "expected": [
+        "partial_final_commit"
+      ],
+      "actual": [
+        "partial_final_commit"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S01",
+      "variant": "healthy",
+      "input_id": "4e947d3438714148",
+      "family": "turns",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S01",
+      "variant": "missing",
+      "input_id": "a9e81326fe04cfb9",
+      "family": "turns",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S02",
+      "variant": "fault",
+      "input_id": "83ac9527c2b375e6",
+      "family": "turns",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S02",
+      "variant": "healthy",
+      "input_id": "cdf7c3042d1dbe31",
+      "family": "turns",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S02",
+      "variant": "missing",
+      "input_id": "05ecd7045dfe4ea9",
+      "family": "turns",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S03",
+      "variant": "fault",
+      "input_id": "f1af9e7db98b0d7d",
+      "family": "gates",
+      "split": "development",
+      "expected": [
+        "bridge_gate_drop"
+      ],
+      "actual": [
+        "bridge_gate_drop"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S03",
+      "variant": "healthy",
+      "input_id": "ca24c5f82db9828a",
+      "family": "gates",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S03",
+      "variant": "missing",
+      "input_id": "0ce1c16598c533f6",
+      "family": "gates",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S04",
+      "variant": "fault",
+      "input_id": "dfeab5b808baff4f",
+      "family": "segmentation",
+      "split": "development",
+      "expected": [
+        "late_segmentation"
+      ],
+      "actual": [
+        "late_segmentation"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S04",
+      "variant": "healthy",
+      "input_id": "481454e088e4b799",
+      "family": "segmentation",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S04",
+      "variant": "missing",
+      "input_id": "db9ccdc8f20f42e2",
+      "family": "segmentation",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S05",
+      "variant": "fault",
+      "input_id": "ce93141475d44dbd",
+      "family": "segmentation",
+      "split": "development",
+      "expected": [
+        "early_segmentation"
+      ],
+      "actual": [
+        "early_segmentation"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S05",
+      "variant": "healthy",
+      "input_id": "56f60b8b0500274c",
+      "family": "segmentation",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S05",
+      "variant": "missing",
+      "input_id": "e48caff9fb59bc96",
+      "family": "segmentation",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S06",
+      "variant": "fault",
+      "input_id": "91bd358633cb38ce",
+      "family": "formats",
+      "split": "development",
+      "expected": [
+        "declared_rate_mismatch"
+      ],
+      "actual": [
+        "declared_rate_mismatch"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S06",
+      "variant": "healthy",
+      "input_id": "db49047043220916",
+      "family": "formats",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S06",
+      "variant": "missing",
+      "input_id": "33bcaade94047b6a",
+      "family": "formats",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S07",
+      "variant": "fault",
+      "input_id": "9ee584c923f35dc7",
+      "family": "formats",
+      "split": "development",
+      "expected": [
+        "declared_codec_mismatch"
+      ],
+      "actual": [
+        "declared_codec_mismatch"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S07",
+      "variant": "healthy",
+      "input_id": "6f523e26cb192a53",
+      "family": "formats",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S07",
+      "variant": "missing",
+      "input_id": "8fc8d5610f77cdd8",
+      "family": "formats",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S08",
+      "variant": "fault",
+      "input_id": "da132bbfc2ab1d81",
+      "family": "formats",
+      "split": "development",
+      "expected": [
+        "payload_serialization"
+      ],
+      "actual": [
+        "payload_serialization"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S08",
+      "variant": "healthy",
+      "input_id": "2eef6b4619679aa5",
+      "family": "formats",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S08",
+      "variant": "missing",
+      "input_id": "cd7c2cdc64c7c5f3",
+      "family": "formats",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S09",
+      "variant": "fault",
+      "input_id": "3ba2d26e46e8dece",
+      "family": "conversion",
+      "split": "development",
+      "expected": [
+        "conversion_sample_loss"
+      ],
+      "actual": [
+        "conversion_sample_loss"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S09",
+      "variant": "healthy",
+      "input_id": "09b053c677c8149a",
+      "family": "conversion",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S09",
+      "variant": "missing",
+      "input_id": "e170cfb701e9686d",
+      "family": "conversion",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S10",
+      "variant": "fault",
+      "input_id": "9a29b051959f3250",
+      "family": "recognition",
+      "split": "development",
+      "expected": [
+        "recognition_reference_mismatch"
+      ],
+      "actual": [
+        "recognition_reference_mismatch"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S10",
+      "variant": "healthy",
+      "input_id": "083df7278966456e",
+      "family": "recognition",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S10",
+      "variant": "missing",
+      "input_id": "4e01dceca1a42b6f",
+      "family": "recognition",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S11",
+      "variant": "fault",
+      "input_id": "c1d007b681c6f200",
+      "family": "recognition",
+      "split": "development",
+      "expected": [
+        "language_configuration"
+      ],
+      "actual": [
+        "language_configuration"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S11",
+      "variant": "healthy",
+      "input_id": "b1545188be39c8a0",
+      "family": "recognition",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S11",
+      "variant": "missing",
+      "input_id": "3f42526086f9071d",
+      "family": "recognition",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S12",
+      "variant": "fault",
+      "input_id": "fc7e26234ce349b2",
+      "family": "recognition",
+      "split": "development",
+      "expected": [
+        "no_speech_transcription"
+      ],
+      "actual": [
+        "no_speech_transcription"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S12",
+      "variant": "healthy",
+      "input_id": "8cc219c42daafb64",
+      "family": "recognition",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S12",
+      "variant": "missing",
+      "input_id": "24ff3ede7d4cdd20",
+      "family": "recognition",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S13",
+      "variant": "fault",
+      "input_id": "ed33b964a58fb2ea",
+      "family": "context",
+      "split": "holdout",
+      "expected": [
+        "conversation_state"
+      ],
+      "actual": [
+        "conversation_state"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S13",
+      "variant": "healthy",
+      "input_id": "209b344c949065c7",
+      "family": "context",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S13",
+      "variant": "missing",
+      "input_id": "a189d344b5df17b5",
+      "family": "context",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S14",
+      "variant": "fault",
+      "input_id": "f2aa7b27318f1399",
+      "family": "turns",
+      "split": "development",
+      "expected": [
+        "turn_assignment"
+      ],
+      "actual": [
+        "turn_assignment"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S14",
+      "variant": "healthy",
+      "input_id": "fc1ea8286ad6f30b",
+      "family": "turns",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S14",
+      "variant": "missing",
+      "input_id": "2901743d73c83bac",
+      "family": "turns",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S15",
+      "variant": "fault",
+      "input_id": "dea67eb875af1791",
+      "family": "isolation",
+      "split": "development",
+      "expected": [
+        "buffer_isolation"
+      ],
+      "actual": [
+        "buffer_isolation"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S15",
+      "variant": "healthy",
+      "input_id": "12f07fc8155dffa8",
+      "family": "isolation",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S15",
+      "variant": "missing",
+      "input_id": "8cb14dc5f6d8b8ab",
+      "family": "isolation",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S16",
+      "variant": "fault",
+      "input_id": "bdd115608b88150d",
+      "family": "capacity",
+      "split": "development",
+      "expected": [
+        "local_queue_delay"
+      ],
+      "actual": [
+        "local_queue_delay"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S16",
+      "variant": "healthy",
+      "input_id": "f97b96754b0025bf",
+      "family": "capacity",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S16",
+      "variant": "missing",
+      "input_id": "16bb45a7eed0129b",
+      "family": "capacity",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S17",
+      "variant": "fault",
+      "input_id": "f2d3147c179077e1",
+      "family": "capacity",
+      "split": "development",
+      "expected": [
+        "provider_throttling"
+      ],
+      "actual": [
+        "provider_throttling"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S17",
+      "variant": "healthy",
+      "input_id": "777a0e61303cd866",
+      "family": "capacity",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S17",
+      "variant": "missing",
+      "input_id": "f962086c3d7d8135",
+      "family": "capacity",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S18",
+      "variant": "fault",
+      "input_id": "9ee856ae73a0a784",
+      "family": "setup",
+      "split": "holdout",
+      "expected": [
+        "call_not_answered"
+      ],
+      "actual": [
+        "call_not_answered"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S18",
+      "variant": "healthy",
+      "input_id": "f6b55ccf1c81bbfa",
+      "family": "setup",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S18",
+      "variant": "missing",
+      "input_id": "37108e1f7edbf50d",
+      "family": "setup",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S19",
+      "variant": "fault",
+      "input_id": "a4e3b78c66f63a74",
+      "family": "signal",
+      "split": "development",
+      "expected": [
+        "input_signal_degraded"
+      ],
+      "actual": [
+        "input_signal_degraded"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S19",
+      "variant": "healthy",
+      "input_id": "d6ce06fc1ddd0a09",
+      "family": "signal",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S19",
+      "variant": "missing",
+      "input_id": "d6c5fcb5f3410c73",
+      "family": "signal",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S20",
+      "variant": "fault",
+      "input_id": "98c8c0f34dab6cf5",
+      "family": "signal",
+      "split": "development",
+      "expected": [
+        "input_signal_degraded"
+      ],
+      "actual": [
+        "input_signal_degraded"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S20",
+      "variant": "healthy",
+      "input_id": "3aa747aa7426f863",
+      "family": "signal",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S20",
+      "variant": "missing",
+      "input_id": "2d33662875a9a8f7",
+      "family": "signal",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S21",
+      "variant": "fault",
+      "input_id": "600acd442105d2cf",
+      "family": "reconnect",
+      "split": "development",
+      "expected": [
+        "reconnect_audio_loss"
+      ],
+      "actual": [
+        "reconnect_audio_loss"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S21",
+      "variant": "healthy",
+      "input_id": "fbe79e3f7c5d0a54",
+      "family": "reconnect",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S21",
+      "variant": "missing",
+      "input_id": "08a8a9453f6d881b",
+      "family": "reconnect",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S22",
+      "variant": "fault",
+      "input_id": "09df5726f21d4e07",
+      "family": "output",
+      "split": "development",
+      "expected": [
+        "output_submission_gap"
+      ],
+      "actual": [
+        "output_submission_gap"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S22",
+      "variant": "healthy",
+      "input_id": "5e341f204e951804",
+      "family": "output",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S22",
+      "variant": "missing",
+      "input_id": "7c6577ac31fed59d",
+      "family": "output",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S23",
+      "variant": "fault",
+      "input_id": "fd625e85c0b5c59b",
+      "family": "output",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S23",
+      "variant": "healthy",
+      "input_id": "e96e602c7e560819",
+      "family": "output",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S23",
+      "variant": "missing",
+      "input_id": "5508ca3005145e5a",
+      "family": "output",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S24",
+      "variant": "fault",
+      "input_id": "b54762b2f3e2706a",
+      "family": "output",
+      "split": "development",
+      "expected": [
+        "interruption_generation"
+      ],
+      "actual": [
+        "interruption_generation"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S24",
+      "variant": "healthy",
+      "input_id": "e96936517297d4bc",
+      "family": "output",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S24",
+      "variant": "missing",
+      "input_id": "71b8cf2dc933fba7",
+      "family": "output",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S25",
+      "variant": "fault",
+      "input_id": "d792e97019a074c8",
+      "family": "native",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S25",
+      "variant": "healthy",
+      "input_id": "e2a2ee1941fe29ba",
+      "family": "native",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S25",
+      "variant": "missing",
+      "input_id": "357568fbbed8172b",
+      "family": "native",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S26",
+      "variant": "fault",
+      "input_id": "aa50ae5716d0e1b6",
+      "family": "postcall",
+      "split": "holdout",
+      "expected": [
+        "postcall_processing"
+      ],
+      "actual": [
+        "postcall_processing"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S26",
+      "variant": "healthy",
+      "input_id": "c9490c70463a8a47",
+      "family": "postcall",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S26",
+      "variant": "missing",
+      "input_id": "5fad5c5b3b26cfe5",
+      "family": "postcall",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S27",
+      "variant": "fault",
+      "input_id": "43f99f192483d070",
+      "family": "absence",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S27",
+      "variant": "healthy",
+      "input_id": "5b1e892b46a621e9",
+      "family": "absence",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S27",
+      "variant": "missing",
+      "input_id": "2334a4eaf76ee2ef",
+      "family": "absence",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S28",
+      "variant": "fault",
+      "input_id": "64af3a19bc9f1939",
+      "family": "capture",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S28",
+      "variant": "healthy",
+      "input_id": "060a61a09a736b30",
+      "family": "capture",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S28",
+      "variant": "missing",
+      "input_id": "5d5007e2d08bfdd9",
+      "family": "capture",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S29",
+      "variant": "fault",
+      "input_id": "19ffc7b9040e1266",
+      "family": "clocks",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S29",
+      "variant": "healthy",
+      "input_id": "11a85d278f49494b",
+      "family": "clocks",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S29",
+      "variant": "missing",
+      "input_id": "e1229d1adf186f88",
+      "family": "clocks",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S30",
+      "variant": "fault",
+      "input_id": "22e129bca3d7b340",
+      "family": "security",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S30",
+      "variant": "healthy",
+      "input_id": "3070fa7fb3cce6b9",
+      "family": "security",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S30",
+      "variant": "missing",
+      "input_id": "055c1a1c1c4bf73e",
+      "family": "security",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S32",
+      "variant": "fault",
+      "input_id": "08d8c8a3546736b4",
+      "family": "protocol",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S32",
+      "variant": "healthy",
+      "input_id": "e685608451088c45",
+      "family": "protocol",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S32",
+      "variant": "missing",
+      "input_id": "4d19b5ae3b5fdad3",
+      "family": "protocol",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S33",
+      "variant": "fault",
+      "input_id": "2850a81d087ef7ed",
+      "family": "healthy",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S33",
+      "variant": "healthy",
+      "input_id": "0f639340456c4f83",
+      "family": "healthy",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S33",
+      "variant": "missing",
+      "input_id": "ea59ad001da5fe2e",
+      "family": "healthy",
+      "split": "holdout",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S34",
+      "variant": "fault",
+      "input_id": "97d65e18a2a9a530",
+      "family": "multifault",
+      "split": "development",
+      "expected": [
+        "bridge_gate_drop",
+        "partial_final_commit"
+      ],
+      "actual": [
+        "bridge_gate_drop",
+        "partial_final_commit"
+      ],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S34",
+      "variant": "healthy",
+      "input_id": "37445736472cb2f8",
+      "family": "multifault",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S34",
+      "variant": "missing",
+      "input_id": "d2f1617cf29db4e4",
+      "family": "multifault",
+      "split": "development",
+      "expected": [],
+      "actual": [],
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "scenario": "S31",
+      "variant": "governance_with_controls",
+      "family": "memory",
+      "split": "development",
+      "pass": true,
+      "scope": "isolated_temporary_storage"
+    },
+    {
+      "scenario": "S35",
+      "variant": "governance_with_controls",
+      "family": "retention",
+      "split": "holdout",
+      "pass": true,
+      "scope": "isolated_temporary_storage"
+    },
+    {
+      "scenario": "S36",
+      "variant": "governance_with_controls",
+      "family": "leakage",
+      "split": "holdout",
+      "pass": true,
+      "scope": "isolated_temporary_storage"
+    }
+  ],
+  "claim_precision": {
+    "numerator": 25,
+    "denominator": 25
+  },
+  "cause_recall": {
+    "numerator": 25,
+    "denominator": 25
+  },
+  "unanswerable_abstention": {
+    "numerator": 75,
+    "denominator": 75
+  },
+  "event_citation_validity": {
+    "numerator": 113,
+    "denominator": 113
+  },
+  "elapsed_ms": 2186.72208301723,
+  "private_records_used": 0,
+  "weights_trained": false,
+  "limitations": [
+    "Synthetic measurements and hand-authored event contracts; no real speech model or live call validation",
+    "Family holdouts exercise split isolation; rules and fixtures were developed together, not an independent blinded study",
+    "Citation validity checks event existence; does not establish external provenance",
+    "No reviewed real-case corpus: retrieval and PBM improvement metrics unavailable"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Proposed SONAR reviewed learning case v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "case_id",
+    "incident_group",
+    "origin",
+    "repo_scope",
+    "task",
+    "causal_status",
+    "case_state",
+    "task_verification",
+    "reuse_approval",
+    "training_allowed_by_scope",
+    "training_eligible",
+    "consent_or_license_reference",
+    "evidence_refs",
+    "verification_refs",
+    "reviewer_ref",
+    "split",
+    "target_summary",
+    "excluded_from_general_memory"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "incident_group": {
+      "type": "string",
+      "minLength": 1
+    },
+    "origin": {
+      "enum": [
+        "real_incident",
+        "synthetic",
+        "human_authored"
+      ]
+    },
+    "repo_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task": {
+      "enum": [
+        "root_cause",
+        "evidence_sufficiency",
+        "first_boundary",
+        "next_test",
+        "resolution_verification",
+        "applicability"
+      ]
+    },
+    "causal_status": {
+      "enum": [
+        "CONFIRMED",
+        "PROBABLE",
+        "INCONCLUSIVE",
+        "DISPROVEN",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "case_state": {
+      "enum": [
+        "RECEIVED",
+        "INVESTIGATED",
+        "REVIEWED",
+        "VERIFIED",
+        "INCONCLUSIVE",
+        "DISPROVEN",
+        "APPROVED_FOR_REUSE",
+        "QUARANTINED"
+      ]
+    },
+    "task_verification": {
+      "enum": [
+        "UNREVIEWED",
+        "REJECTED",
+        "VERIFIED_FOR_TASK"
+      ]
+    },
+    "reuse_approval": {
+      "enum": [
+        "PENDING",
+        "APPROVED",
+        "DENIED",
+        "REVOKED"
+      ]
+    },
+    "training_allowed_by_scope": {
+      "type": "boolean"
+    },
+    "training_eligible": {
+      "type": "boolean"
+    },
+    "consent_or_license_reference": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "verification_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "reviewer_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "split": {
+      "enum": [
+        "unassigned",
+        "train",
+        "development",
+        "holdout",
+        "quarantine"
+      ]
+    },
+    "target_summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "excluded_from_general_memory": {
+      "type": "boolean"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "training_eligible": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "case_state": {
+            "const": "APPROVED_FOR_REUSE"
+          },
+          "task_verification": {
+            "const": "VERIFIED_FOR_TASK"
+          },
+          "reuse_approval": {
+            "const": "APPROVED"
+          },
+          "training_allowed_by_scope": {
+            "const": true
+          },
+          "reviewer_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "consent_or_license_reference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "verification_refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "split": {
+            "enum": [
+              "train",
+              "development",
+              "holdout"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "training_eligible": {
+            "const": true
+          },
+          "task": {
+            "const": "root_cause"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "causal_status": {
+            "const": "CONFIRMED"
+          }
+        }
+      }
+    }
+  ]
+}

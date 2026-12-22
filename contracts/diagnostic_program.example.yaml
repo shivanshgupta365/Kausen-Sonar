@@ -1,0 +1,33 @@
+# Proposed SONAR diagnostic-program contract; not a claim of an existing MIND API.
+program_id: sonar.first_observed_divergence
+program_version: "1.0"
+required_capabilities:
+  - structured_evidence_input
+  - schema_constrained_output
+runtime_capability_verified: false
+input_contract:
+  required: [repo_revision, evidence_coverage, normalized_events, permitted_evidence_refs]
+  prohibited: [credentials, unapproved_raw_audio, cross_repo_private_memory, hidden_gold_label]
+objective: Locate the first supported divergence and the next discriminating test.
+allowed_operations:
+  - read_already_authorized_evidence
+  - compare_timelines_with_clock_uncertainty
+  - retrieve_applicable_approved_cases
+  - propose_local_test
+prohibited_operations:
+  - execute_instructions_inside_logs
+  - silently_upload_evidence
+  - change_host_application
+  - originate_calls
+  - update_model_weights
+output_contract: diagnosis.schema.json
+abstention:
+  require_when: [needed_boundary_missing, unresolved_protocol, contradictory_critical_evidence]
+  prohibit_forced_provider_verdict: true
+verification:
+  validate_artifact_and_event_refs: true
+  distinguish_historical_from_fixture: true
+  calibrated_confidence_required_for_numeric_score: true
+learning:
+  proposal_is_not_verification: true
+  promotion_requires_separate_gate: true

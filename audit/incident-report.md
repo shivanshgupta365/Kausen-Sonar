@@ -1,0 +1,4 @@
+# Reference incident: insufficient evidence
+Supplied report describes recognition fragments and repeated turns on 12 November 2026 around 10:06 IST. Not independently observed. No recording was located or read: none was separately supplied and authorized. No provider event, exact A/B payload, deployment revision, session mapping or committed turn retained in this task. A through E unknown. No provider responsibility established; no confirmed training label.
+
+Competing hypotheses: live codec/rate mismatch, local gating, premature partial commit, final-event drain, session correlation, provider recognition, or post-call persistence divergence. Smallest discriminating test: correlate exact A/B chunks, raw C events and D commits by attempt/stream/turn on a separately authorized capture. Independent ASR of mixed recording cannot settle these hypotheses.

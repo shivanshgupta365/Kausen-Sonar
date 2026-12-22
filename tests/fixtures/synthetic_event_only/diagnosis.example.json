@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "diagnosis_id": "example-diagnosis-01",
+  "bundle_id": "synthetic-bundle-01",
+  "scope": "synthetic_fixture",
+  "engine": {
+    "kind": "example_template",
+    "name": "manual-proposed-output",
+    "version": "1.0",
+    "checkpoint_hash": null
+  },
+  "observed_problem": "The invented event sequence finalizes a partial and then ignores a different final.",
+  "first_divergence": "C→D final reconciliation",
+  "cause_status": "PROBABLE",
+  "confidence": {
+    "band": "unassessed",
+    "numeric_score": null,
+    "calibration_run": null,
+    "reason": "Template only. The implementation has not executed this fixture."
+  },
+  "evidence": [
+    {
+      "evidence_id": "ev-1",
+      "event_ids": [
+        "evt-1",
+        "evt-2",
+        "evt-3",
+        "evt-4"
+      ],
+      "artifact_id": "artifact-messages",
+      "note": "Invented sequence and synthetic application contract."
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "h-1",
+      "description": "Synthetic application fails to reconcile a corrected final result.",
+      "status": "PROBABLE",
+      "support_refs": [
+        "ev-1"
+      ],
+      "counterevidence_refs": [],
+      "missing_evidence": [
+        "Executed isolated reproduction and controls."
+      ],
+      "next_test": "Implement and run the event-state fixture against faulty, corrected, and safe speculative handlers."
+    }
+  ],
+  "verification_status": "NOT_RUN",
+  "learning_eligible": false,
+  "limitations": [
+    "Not a provider diagnosis.",
+    "Not a trained PBM result."
+  ]
+}

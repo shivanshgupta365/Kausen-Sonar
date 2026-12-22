@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "case_id": "synthetic-case-01",
+  "incident_group": "synthetic-family-final-reconciliation",
+  "origin": "synthetic",
+  "repo_scope": "synthetic-project-01",
+  "task": "root_cause",
+  "causal_status": "PROBABLE",
+  "case_state": "RECEIVED",
+  "task_verification": "UNREVIEWED",
+  "reuse_approval": "PENDING",
+  "training_allowed_by_scope": false,
+  "training_eligible": false,
+  "consent_or_license_reference": null,
+  "evidence_refs": [
+    "synthetic-bundle-01"
+  ],
+  "verification_refs": [],
+  "reviewer_ref": null,
+  "split": "unassigned",
+  "target_summary": "Proposed final-reconciliation fixture; execute and review before any learning use.",
+  "excluded_from_general_memory": true
+}

@@ -1,0 +1,21 @@
+{
+  "observed": [
+    "existing SONAR source and four baseline tests",
+    "Kausen Git identity",
+    "prompt pack contracts"
+  ],
+  "reported": [
+    "incident narrative"
+  ],
+  "missing": [
+    "CuraFamily exact checkout",
+    "deployed revision",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "authorized recording"
+  ],
+  "historical_root_cause": "UNCONFIRMED"
+}

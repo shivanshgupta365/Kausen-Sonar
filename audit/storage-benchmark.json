@@ -1,0 +1,36 @@
+{
+  "scope": "synthetic_encrypted_spool_fsync",
+  "rows": [
+    {
+      "streams": 1,
+      "records": 25,
+      "disk_bytes": 32685,
+      "disk_bytes_per_second": 595915.1018037383,
+      "elapsed_seconds": 0.05484841699944809,
+      "cpu_seconds": 0.0395,
+      "rss_bytes": 31031296,
+      "recoverable_records": 25
+    },
+    {
+      "streams": 5,
+      "records": 125,
+      "disk_bytes": 163425,
+      "disk_bytes_per_second": 5965767.940476945,
+      "elapsed_seconds": 0.027393790980568156,
+      "cpu_seconds": 0.024123999999999993,
+      "rss_bytes": 31571968,
+      "recoverable_records": 125
+    },
+    {
+      "streams": 20,
+      "records": 500,
+      "disk_bytes": 656100,
+      "disk_bytes_per_second": 6658981.383423786,
+      "elapsed_seconds": 0.09852858301019296,
+      "cpu_seconds": 0.09001600000000001,
+      "rss_bytes": 31604736,
+      "recoverable_records": 500
+    }
+  ],
+  "live_capacity_verified": false
+}

@@ -1,0 +1,78 @@
+{
+  "scope": "local_synthetic_only",
+  "results": [
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 10.789355375018204,
+      "log": "acceptance-1.log"
+    },
+    {
+      "command": [
+        "/usr/bin/sandbox-exec",
+        "-p",
+        "(version 1)(allow default)(deny network*)",
+        "node",
+        "--test",
+        "tests/capture.test.mjs",
+        "tests/boundary_capture.test.mjs"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5153462910093367,
+      "log": "acceptance-2.log"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "src/cli.py",
+        "doctor"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.2718504579970613,
+      "log": "acceptance-3.log"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "src/cli.py",
+        "report",
+        "tests/fixtures/synthetic_event_only",
+        "--markdown"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5403594999806955,
+      "log": "acceptance-4.log"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "src/cli.py",
+        "benchmark"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.683776374993613,
+      "log": "acceptance-5.log"
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "src/cli.py",
+        "matrix"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.5287247500091325,
+      "log": "acceptance-6.log"
+    }
+  ],
+  "passed": true,
+  "live_validation": false,
+  "host_scripts_run": false
+}

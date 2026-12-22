@@ -1,0 +1,9 @@
+{
+  "status": "READY_FOR_DATA",
+  "model": "KAUSEN MIND PBM",
+  "inference_used": false,
+  "weights_trained": false,
+  "dataset_count": 0,
+  "reason": "No authorized reviewed SONAR training corpus or verified voice inference contract",
+  "shared_hold_hours": 36
+}

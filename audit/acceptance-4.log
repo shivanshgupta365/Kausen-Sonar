@@ -1,0 +1,17 @@
+**Caller-visible problem:** Boundary divergence in supplied evidence; scope synthetic_fixture.
+
+**What is proven:** finding-1: evt-1, evt-2, evt-3, evt-4
+
+**First observed failure boundary:** D.
+
+**Cause status:** PROBABLE for synthetic_fixture; historical responsibility unconfirmed.
+
+**Competing explanations:** partial_final_commit (PROBABLE)
+
+**Exact next test:** Replay delayed final with final-only commit control. Any new content capture or provider replay requires separate scope.
+
+**Code/config involvement:** Deployment revision synthetic-fixture-v1; source applicability must be checked.
+
+**Changes performed:** Read supplied local bundle and perform deterministic analysis; no host change.
+
+**Learning status:** Review and independent consent/quarantine gates required. No training label promoted.

@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "synthetic-bundle-01",
+  "repo_id": "synthetic-project-01",
+  "call_ref": "synthetic-call-01",
+  "scope": "synthetic_fixture",
+  "deployment_revision": "synthetic-fixture-v1",
+  "protocols": [
+    "mock-not-provider-protocol"
+  ],
+  "capture_provenance": "Invented event-only example; no audio captured or replayed.",
+  "contains_raw_audio": false,
+  "coverage": {
+    "A": {
+      "status": "not_applicable",
+      "reason": "Event-only mock, no audio/provider path exists.",
+      "expected_events": null,
+      "retained_events": null
+    },
+    "B": {
+      "status": "not_applicable",
+      "reason": "Event-only mock, no audio/provider path exists.",
+      "expected_events": null,
+      "retained_events": null
+    },
+    "C": {
+      "status": "complete",
+      "reason": "All designed synthetic events supplied.",
+      "expected_events": 2,
+      "retained_events": 2
+    },
+    "D": {
+      "status": "complete",
+      "reason": "All designed synthetic events supplied.",
+      "expected_events": 2,
+      "retained_events": 2
+    },
+    "E": {
+      "status": "not_applicable",
+      "reason": "Event-only mock, no audio/provider path exists.",
+      "expected_events": null,
+      "retained_events": null
+    }
+  },
+  "artifacts": [
+    {
+      "artifact_id": "artifact-messages",
+      "relative_path": "raw_synthetic_messages.json",
+      "sha256": "71ad3ccbb65a2d2455b515a6f52e2504958d59fbd09653ceb8430d1dd64177ec",
+      "size_bytes": 685,
+      "kind": "synthetic_protocol_messages",
+      "sensitivity": "synthetic",
+      "encrypted": false,
+      "parent_artifact_ids": [],
+      "transform_description": null
+    },
+    {
+      "artifact_id": "artifact-events",
+      "relative_path": "events.jsonl",
+      "sha256": "befcf74d6d15d516e6b44dc000d86b841950812c5ff1a8524352bc74c53b7d04",
+      "size_bytes": 3138,
+      "kind": "normalized_synthetic_events",
+      "sensitivity": "synthetic",
+      "encrypted": false,
+      "parent_artifact_ids": [
+        "artifact-messages"
+      ],
+      "transform_description": "Supplied synthetic events enriched with SHA256 of supplied synthetic messages and explicit mock final-reconciliation contract"
+    }
+  ],
+  "event_file": "events.jsonl",
+  "limitations": [
+    "Not a recording.",
+    "No provider API, SONAR runtime, reproduction or model training was executed for this example.",
+    "Fixture labels are proposed expectations, not historical incident findings."
+  ],
+  "permission_reference": null,
+  "retention_expires_at": null
+}

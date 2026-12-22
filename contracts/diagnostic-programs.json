@@ -1,0 +1,177 @@
+[
+  {
+    "program_id": "sonar.first_boundary",
+    "program_version": "1.0",
+    "runtime_capability_verified": false,
+    "implemented_engine": "deterministic_rule",
+    "input_contract": "bundle.schema.json + event.schema.json",
+    "output_contract": "structured local result; reporting.report emits diagnosis.schema.json",
+    "allowed_operations": [
+      "read_authorized_local_evidence",
+      "request_missing_evidence",
+      "compare_synthetic_controls"
+    ],
+    "forbidden_operations": [
+      "host_writes",
+      "provider_calls",
+      "remote_model",
+      "weight_training"
+    ],
+    "abstention_required": [
+      "missing_boundaries",
+      "contradictory_events",
+      "clock_ambiguity",
+      "unverified_source_applicability"
+    ]
+  },
+  {
+    "program_id": "sonar.evidence_sufficiency",
+    "program_version": "1.0",
+    "runtime_capability_verified": false,
+    "implemented_engine": "deterministic_rule",
+    "input_contract": "bundle.schema.json + event.schema.json",
+    "output_contract": "structured local result; reporting.report emits diagnosis.schema.json",
+    "allowed_operations": [
+      "read_authorized_local_evidence",
+      "request_missing_evidence",
+      "compare_synthetic_controls"
+    ],
+    "forbidden_operations": [
+      "host_writes",
+      "provider_calls",
+      "remote_model",
+      "weight_training"
+    ],
+    "abstention_required": [
+      "missing_boundaries",
+      "contradictory_events",
+      "clock_ambiguity",
+      "unverified_source_applicability"
+    ]
+  },
+  {
+    "program_id": "sonar.rank_hypotheses",
+    "program_version": "1.0",
+    "runtime_capability_verified": false,
+    "implemented_engine": "deterministic_rule",
+    "input_contract": "bundle.schema.json + event.schema.json",
+    "output_contract": "structured local result; reporting.report emits diagnosis.schema.json",
+    "allowed_operations": [
+      "read_authorized_local_evidence",
+      "request_missing_evidence",
+      "compare_synthetic_controls"
+    ],
+    "forbidden_operations": [
+      "host_writes",
+      "provider_calls",
+      "remote_model",
+      "weight_training"
+    ],
+    "abstention_required": [
+      "missing_boundaries",
+      "contradictory_events",
+      "clock_ambiguity",
+      "unverified_source_applicability"
+    ]
+  },
+  {
+    "program_id": "sonar.next_test",
+    "program_version": "1.0",
+    "runtime_capability_verified": false,
+    "implemented_engine": "deterministic_rule",
+    "input_contract": "bundle.schema.json + event.schema.json",
+    "output_contract": "structured local result; reporting.report emits diagnosis.schema.json",
+    "allowed_operations": [
+      "read_authorized_local_evidence",
+      "request_missing_evidence",
+      "compare_synthetic_controls"
+    ],
+    "forbidden_operations": [
+      "host_writes",
+      "provider_calls",
+      "remote_model",
+      "weight_training"
+    ],
+    "abstention_required": [
+      "missing_boundaries",
+      "contradictory_events",
+      "clock_ambiguity",
+      "unverified_source_applicability"
+    ]
+  },
+  {
+    "program_id": "sonar.applicability",
+    "program_version": "1.0",
+    "runtime_capability_verified": false,
+    "implemented_engine": "deterministic_rule",
+    "input_contract": "bundle.schema.json + event.schema.json",
+    "output_contract": "structured local result; reporting.report emits diagnosis.schema.json",
+    "allowed_operations": [
+      "read_authorized_local_evidence",
+      "request_missing_evidence",
+      "compare_synthetic_controls"
+    ],
+    "forbidden_operations": [
+      "host_writes",
+      "provider_calls",
+      "remote_model",
+      "weight_training"
+    ],
+    "abstention_required": [
+      "missing_boundaries",
+      "contradictory_events",
+      "clock_ambiguity",
+      "unverified_source_applicability"
+    ]
+  },
+  {
+    "program_id": "sonar.resolution_verification",
+    "program_version": "1.0",
+    "runtime_capability_verified": false,
+    "implemented_engine": "deterministic_rule",
+    "input_contract": "bundle.schema.json + event.schema.json",
+    "output_contract": "structured local result; reporting.report emits diagnosis.schema.json",
+    "allowed_operations": [
+      "read_authorized_local_evidence",
+      "request_missing_evidence",
+      "compare_synthetic_controls"
+    ],
+    "forbidden_operations": [
+      "host_writes",
+      "provider_calls",
+      "remote_model",
+      "weight_training"
+    ],
+    "abstention_required": [
+      "missing_boundaries",
+      "contradictory_events",
+      "clock_ambiguity",
+      "unverified_source_applicability"
+    ]
+  },
+  {
+    "program_id": "sonar.learning_eligibility",
+    "program_version": "1.0",
+    "runtime_capability_verified": false,
+    "implemented_engine": "deterministic_rule",
+    "input_contract": "bundle.schema.json + event.schema.json",
+    "output_contract": "structured local result; reporting.report emits diagnosis.schema.json",
+    "allowed_operations": [
+      "read_authorized_local_evidence",
+      "request_missing_evidence",
+      "compare_synthetic_controls"
+    ],
+    "forbidden_operations": [
+      "host_writes",
+      "provider_calls",
+      "remote_model",
+      "weight_training"
+    ],
+    "abstention_required": [
+      "missing_boundaries",
+      "contradictory_events",
+      "clock_ambiguity",
+      "unverified_source_applicability"
+    ]
+  }
+]

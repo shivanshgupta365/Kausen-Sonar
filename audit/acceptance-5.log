@@ -1,0 +1,107 @@
+{
+  "engine": "deterministic_rule",
+  "timestamp": "2026-11-12T09:59:47.076532+00:00",
+  "cases": [
+    {
+      "case": "5feceb66ffc8",
+      "split": "development",
+      "group": "reconciliation",
+      "expected": "partial_final_commit",
+      "actual": "partial_final_commit",
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "case": "6b86b273ff34",
+      "split": "development",
+      "group": "reconciliation",
+      "expected": "insufficient_evidence",
+      "actual": "insufficient_evidence",
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "case": "d4735e3a265e",
+      "split": "holdout",
+      "group": "absence",
+      "expected": "insufficient_evidence",
+      "actual": "insufficient_evidence",
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "case": "4e07408562be",
+      "split": "development",
+      "group": "gating",
+      "expected": "bridge_gate_drop",
+      "actual": "bridge_gate_drop",
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "case": "4b227777d4dd",
+      "split": "development",
+      "group": "gating",
+      "expected": "insufficient_evidence",
+      "actual": "insufficient_evidence",
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "case": "ef2d127de37b",
+      "split": "development",
+      "group": "gating",
+      "expected": "insufficient_evidence",
+      "actual": "insufficient_evidence",
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "case": "e7f6c011776e",
+      "split": "holdout",
+      "group": "commit-integrity",
+      "expected": "final_commit_mismatch",
+      "actual": "final_commit_mismatch",
+      "pass": true,
+      "scope": "synthetic_fixture"
+    },
+    {
+      "case": "7902699be42c",
+      "split": "holdout",
+      "group": "commit-integrity",
+      "expected": "insufficient_evidence",
+      "actual": "insufficient_evidence",
+      "pass": true,
+      "scope": "synthetic_fixture"
+    }
+  ],
+  "passed": 8,
+  "total": 8,
+  "claim_precision": {
+    "numerator": 3,
+    "denominator": 3
+  },
+  "cause_recall": {
+    "numerator": 3,
+    "denominator": 3
+  },
+  "unanswerable_abstention": {
+    "numerator": 5,
+    "denominator": 5
+  },
+  "citation_validity": {
+    "numerator": 8,
+    "denominator": 8
+  },
+  "elapsed_ms": 341.437291004695,
+  "peak_rss_bytes": 23478272,
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "retrieval_comparison": null,
+  "pbm_comparison": null,
+  "limitations": [
+    "Eight synthetic controls; not production accuracy",
+    "Holdout groups exercise harness isolation, not an independently blinded development process",
+    "No private data, ASR model, provider replay or weight training",
+    "S01-S36 synthetic coverage is in the separate matrix command; no live acoustic/runtime validation"
+  ]
+}

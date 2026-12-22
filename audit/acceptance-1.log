@@ -1,0 +1,50 @@
+test_cli_mcp_and_no_content_leak (test_acceptance.Acceptance.test_cli_mcp_and_no_content_leak) ... ok
+test_install_fresh_upgrade_preserves_other_identity (test_acceptance.Acceptance.test_install_fresh_upgrade_preserves_other_identity) ... ok
+test_readonly_profile_blocks_write_on_temporary_reference (test_acceptance.Acceptance.test_readonly_profile_blocks_write_on_temporary_reference) ... ok
+test_traversal_symlink_and_wrong_coverage (test_acceptance.Acceptance.test_traversal_symlink_and_wrong_coverage) ... ok
+test_decode_comparator (test_adapters.Adapters.test_decode_comparator) ... ok
+test_limits (test_adapters.Adapters.test_limits) ... ok
+test_metrics (test_adapters.Adapters.test_metrics) ... ok
+test_distinct_protocols (test_adapters.Protocols.test_distinct_protocols) ... ok
+test_malformed_decode_and_timeout (test_adapters.Protocols.test_malformed_decode_and_timeout) ... ok
+test_bundle_integrity (test_capture.Capture.test_bundle_integrity) ... ok
+test_encryption_crash_disk_full (test_capture.Capture.test_encryption_crash_disk_full) ... ok
+test_queue_ownership_quota_privacy (test_capture.Capture.test_queue_ownership_quota_privacy) ... ok
+test_process_bundle_and_payload_replay (test_capture.CollectorProcess.test_process_bundle_and_payload_replay) ... ok
+test_holdout_never_retrieved (test_cases.Memory.test_holdout_never_retrieved) ... ok
+test_persistence_review_isolation_stale_revoke (test_cases.Memory.test_persistence_review_isolation_stale_revoke) ... ok
+test_selected_scope_avoids_generic_scan_and_stales (test_cases.Memory.test_selected_scope_avoids_generic_scan_and_stales) ... ok
+test_scoped_export_quarantine_pause_leakage_revocation (test_dataset.Dataset.test_scoped_export_quarantine_pause_leakage_revocation) ... ok
+test_complete_close_and_exact_payloads (test_finalization.Finalization.test_complete_close_and_exact_payloads) ... ok
+test_killed_collector_recovers_without_clean_close (test_finalization.Finalization.test_killed_collector_recovers_without_clean_close) ... ok
+test_loss_missing_close_and_corruption_never_complete (test_finalization.Finalization.test_loss_missing_close_and_corruption_never_complete) ... ok
+test_node_to_python_exact_boundary_pipeline (test_finalization.Finalization.test_node_to_python_exact_boundary_pipeline) ... ok
+test_nonfinite_contract_rejected (test_finalization.Finalization.test_nonfinite_contract_rejected) ... ok
+test_clock_ambiguity_abstains (test_investigate.Investigate.test_clock_ambiguity_abstains) ... ok
+test_gate_and_concurrency (test_investigate.Investigate.test_gate_and_concurrency) ... ok
+test_identical_final_and_unknown_contract_do_not_accuse (test_investigate.Investigate.test_identical_final_and_unknown_contract_do_not_accuse) ... ok
+test_original_timing_and_cancellation (test_investigate.Investigate.test_original_timing_and_cancellation) ... ok
+test_partial_control_and_missing (test_investigate.Investigate.test_partial_control_and_missing) ... ok
+test_payload_and_clock (test_investigate.Investigate.test_payload_and_clock) ... ok
+test_reconciled_speculation_is_not_defect (test_investigate.Investigate.test_reconciled_speculation_is_not_defect) ... ok
+test_supplied_diagnosis_schema (test_investigate.Investigate.test_supplied_diagnosis_schema) ... ok
+test_all_36_scenarios_with_controls_and_missing_evidence (test_matrix.Matrix.test_all_36_scenarios_with_controls_and_missing_evidence) ... ok
+test_paired_manifest_and_negative_trials (test_matrix.Matrix.test_paired_manifest_and_negative_trials) ... ok
+test_hold_and_denials (test_pbm.PBM.test_hold_and_denials) ... ok
+test_expiry_changed_file_and_symlink_fail_closed (test_retention.RetentionTests.test_expiry_changed_file_and_symlink_fail_closed) ... ok
+test_revocation_propagates_and_purge_is_exact (test_retention.RetentionTests.test_revocation_propagates_and_purge_is_exact) ... ok
+test_S04_S05_S09_sample_loss_and_resampling_controls (test_scenarios.Scenarios.test_S04_S05_S09_sample_loss_and_resampling_controls) ... ok
+test_S06_S07_S08_format_and_serialization (test_scenarios.Scenarios.test_S06_S07_S08_format_and_serialization) ... ok
+test_S23_S25_mark_and_opaque (test_scenarios.Scenarios.test_S23_S25_mark_and_opaque) ... ok
+test_S30_S32_injection_and_unknown_protocol (test_scenarios.Scenarios.test_S30_S32_injection_and_unknown_protocol) ... ok
+test_S34_multiple_faults (test_scenarios.Scenarios.test_S34_multiple_faults) ... ok
+test_programs_operate_on_evidence (test_scenarios.Scenarios.test_programs_operate_on_evidence) ... ok
+test_audio_requires_authorization_and_reports_signal (test_sonar.SonarTests.test_audio_requires_authorization_and_reports_signal) ... ok
+test_call_correlation_and_abstention (test_sonar.SonarTests.test_call_correlation_and_abstention) ... ok
+test_mcp_stdio_handshake_and_tool_call (test_sonar.SonarTests.test_mcp_stdio_handshake_and_tool_call) ... ok
+test_two_repos_and_incremental_index (test_sonar.SonarTests.test_two_repos_and_incremental_index) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 10.141s
+
+OK

@@ -1,0 +1,14 @@
+{
+  "version": "0.2.1",
+  "plugin_id": "kausen-sonar@personal",
+  "installed_path": "/Users/ssg/.codex/plugins/cache/personal/kausen-sonar/0.2.1",
+  "source_cache_mismatches": [],
+  "server_info": {
+    "name": "kausen-sonar",
+    "version": "0.2.1"
+  },
+  "tool_count": 11,
+  "diagnosis_status": "observed_boundary_divergence",
+  "installed_mcp_call_passed": true,
+  "desktop_chat_refresh_observed": false
+}

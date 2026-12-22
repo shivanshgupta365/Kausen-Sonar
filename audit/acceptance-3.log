@@ -1,0 +1,20 @@
+{
+  "plugin": "kausen-sonar",
+  "version": "0.2.1",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "optional_binaries": {
+    "ffmpeg": true,
+    "ffprobe": true,
+    "whisper-cli": true
+  },
+  "dependencies": {
+    "jsonschema": "4.26.0",
+    "cryptography": "46.0.5",
+    "jiwer": "4.0.0",
+    "onnxruntime": "unavailable"
+  },
+  "live_validation": false,
+  "default_capture": "off",
+  "external_replay": "unsupported",
+  "weight_training": "disabled"
+}

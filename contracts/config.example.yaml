@@ -1,0 +1,65 @@
+# PROPOSED CONFIGURATION TEMPLATE, NOT AN AUTHORIZATION OR CURRENT SONAR API.
+# Resolve actual paths/config integration during implementation. All external actions default deny.
+schema_version: "1.0"
+project:
+  sonar_source_root: null
+  authorized_host_roots: []
+  evidence_root: null
+  repo_aliases: []
+permissions:
+  approval_reference: null
+  production_record_reads: false
+  private_audio_read: false
+  new_audio_capture: false
+  transcript_capture: false
+  external_audio_replay: false
+  remote_model_private_context: false
+  apply_host_patch: false
+  deploy_staging: false
+  deploy_production: false
+  real_test_calls: false
+  parameter_training: false
+  promote_program_or_model: false
+  scope: {}
+  expires_at: null
+capture:
+  mode: "off"
+  eligible_call_ids: []
+  consent_policy_reference: null
+  retention_hours: null  # Must be a finite approved value before sensitive capture is enabled.
+  encryption_key_reference: null
+  max_queue_bytes: 8388608  # Proposed starting limits; profile before use.
+  max_queue_events: 4096
+  max_artifact_bytes: 52428800
+  on_overload: drop_diagnostic_record_and_report_gap
+  block_conversation: false
+  telemetry: false
+collector:
+  transport: local_ipc
+  listen_all_interfaces: false
+  authenticated_remote_transport: false
+  max_workers: 2
+  disk_quota_bytes: null  # Choose a bounded quota before enabling content storage.
+analysis:
+  network_access: false
+  asr_backend: none
+  asr_model_path: null
+  allow_model_download: false
+  worker_count: 1
+  vad_comparator: optional
+  preserve_no_vad_comparison: true
+  human_reference_required_for_accuracy: true
+  cloud_dashboard_export: false
+mcp_output:
+  mode: sanitized_findings_only
+  include_raw_audio: false
+  include_private_transcripts: false
+  include_credentials: false
+learning:
+  auto_promote_cases: false
+  share_raw_across_repos: false
+  generalized_patterns_require_review: true
+  holdout_excluded_from_retrieval: true
+  model_training_mode: prepare_only
+  active_checkpoint_mutation: false
+  retain_counterexamples: true

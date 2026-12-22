@@ -1,0 +1,28 @@
+{
+  "notice": "Synthetic invented messages for a test fixture. Not captured from Sarvam or CuraFamily.",
+  "application_contract": "Final text must be reconciled before finalizing the example task; this is a synthetic contract.",
+  "messages": [
+    {
+      "id": "raw-1",
+      "type": "mock.partial",
+      "text": "not yet"
+    },
+    {
+      "id": "raw-2",
+      "type": "mock.commit",
+      "text": "not yet",
+      "source": "raw-1"
+    },
+    {
+      "id": "raw-3",
+      "type": "mock.final",
+      "text": "yes"
+    },
+    {
+      "id": "raw-4",
+      "type": "mock.ignore",
+      "source": "raw-3",
+      "reason": "turn already finalized without reconciliation"
+    }
+  ]
+}

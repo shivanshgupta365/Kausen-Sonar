@@ -1,0 +1,35 @@
+TAP version 13
+# Subtest: off, disallowed, queue ownership and overload preserve application bytes
+ok 1 - off, disallowed, queue ownership and overload preserve application bytes
+  ---
+  duration_ms: 1.200459
+  ...
+# Subtest: slow or dead collector has finite shutdown and does not block offer
+ok 2 - slow or dead collector has finite shutdown and does not block offer
+  ---
+  duration_ms: 65.491042
+  ...
+# Subtest: concurrent calls and reconnect streams retain independent identities
+ok 3 - concurrent calls and reconnect streams retain independent identities
+  ---
+  duration_ms: 0.553083
+  ...
+# Subtest: disabled, unavailable/full observers preserve synthetic bridge output
+ok 4 - disabled, unavailable/full observers preserve synthetic bridge output
+  ---
+  duration_ms: 2.571958
+  ...
+# Subtest: metadata minimization and independent sessions
+ok 5 - metadata minimization and independent sessions
+  ---
+  duration_ms: 0.328542
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 358.468791
