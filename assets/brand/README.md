@@ -30,4 +30,3 @@ Primary request: an elegant visual metaphor for tracing voice evidence through d
 Style: exceptionally refined 3D editorial art direction, graphite studio ground, frosted glass, soft studio light, restrained luminous edges and subtle optical highlights. Large legible shapes with generous negative space, strong depth and balanced composition. Match a premium software-research brand.
 Constraints: entirely text-free, no labels, no numbers, no invented screens, no performance charts, no microphone stock icon, no people, no logos, no watermark. This is conceptual artwork, not a literal pipeline diagram or measured result. Full-bleed final artwork, no frame.
 ```
-
