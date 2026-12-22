@@ -19,8 +19,6 @@ See [source provenance and publication checks](docs/PUBLICATION.md).
 
 ![Concept illustration of a continuous audio waveform crossing distinct evidence boundaries](assets/brand/sonar-concept.png)
 
-*Concept artwork for correlated voice evidence; not a measured signal or pipeline diagram.*
-
 - Bounded Python and Node capture adapters, encrypted local spooling, and
   producer-close coverage checks.
 - Correlated evidence bundles, deterministic diagnosis, and local mock replay.
