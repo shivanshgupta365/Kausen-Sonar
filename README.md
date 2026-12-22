@@ -1,5 +1,7 @@
 # Kausen Sonar
 
+![Kausen Sonar — Local voice diagnostics](assets/brand/sonar-banner.png)
+
 **Local voice diagnostics, evidence capture, and deterministic replay.**
 
 Sonar 0.2.1 brings its Python engine, Node capture adapters, CLI, MCP plugin,
@@ -14,6 +16,10 @@ The older standalone 0.1.1 implementation remains on its
 See [source provenance and publication checks](docs/PUBLICATION.md).
 
 ## What is included
+
+![Concept illustration of a continuous audio waveform crossing distinct evidence boundaries](assets/brand/sonar-concept.png)
+
+*Concept artwork for correlated voice evidence; not a measured signal or pipeline diagram.*
 
 - Bounded Python and Node capture adapters, encrypted local spooling, and
   producer-close coverage checks.
